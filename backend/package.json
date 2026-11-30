@@ -1,0 +1,15 @@
+{
+  "name": "petcare-backend",
+  "version": "1.0.0",
+  "description": "API REST PetCare con Express, SQLite y Swagger",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "sql.js": "^1.12.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
