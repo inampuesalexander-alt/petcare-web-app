@@ -6,7 +6,7 @@ const swaggerSpec = {
     description:
       'API RESTful de gestión veterinaria PetCare desarrollada con Node.js, Express y SQLite. Incluye gestión de usuarios, mascotas y reservas con detección de conflictos de horario.'
   },
-  servers: [{ url: 'http://localhost:4000', description: 'Servidor local de desarrollo' }],
+  servers: [{ url: 'https://petcare-web-app.onrender.com', description: 'Servidor en producción (Render)' }],
   tags: [
     { name: 'Autenticación', description: 'Registro e inicio de sesión de propietarios' },
     { name: 'Mascotas', description: 'CRUD de mascotas asociadas a cada propietario' },

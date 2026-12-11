@@ -46,7 +46,7 @@ export default function Navbar() {
             </>
           )}
           <a
-            href="http://localhost:4000/api-docs"
+            href="https://petcare-web-app.onrender.com/api-docs"
             target="_blank"
             rel="noreferrer"
             className="swagger-pill"
