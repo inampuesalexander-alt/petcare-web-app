@@ -10,7 +10,15 @@ const PORT = process.env.PORT || 4000;
 const app = express();
 
 // Middlewares base
-app.use(cors({ origin: ['http://localhost:5173', 'http://127.0.0.1:5173'] }));
+app.use(cors({
+  origin: [
+    'http://localhost:5173',
+    'http://127.0.0.1:5173',
+    'https://petcare-web-app-phi.vercel.app'
+  ],
+  methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
+  allowedHeaders: ['Content-Type', 'Authorization']
+}));
 app.use(express.json());
 
 // Documentacion interactiva Swagger / OpenAPI 3
